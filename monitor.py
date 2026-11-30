@@ -10,7 +10,7 @@ while True:
 
         if response.status_code == 200:
             data = response.json()
-            print(data["status"])
+            print(data["status"], flush=True)
 
         else:
             print("Server error:", response.status_code)
